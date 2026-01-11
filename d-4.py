@@ -5,6 +5,7 @@ class MyCounterV1:
     def count_up(self):
         self.value = self.value + 1
 
+
 # counter1 = MyCounterV1(value=0)
 # print(counter1.value)  # 0
 

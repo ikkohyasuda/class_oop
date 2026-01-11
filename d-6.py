@@ -9,6 +9,7 @@ class MyCounterV3:
     def count_down(self):
         self.value = self.value - self.step
 
+
 # counter1 = MyCounterV3(value=1, step=2)
 # print(counter1.value)  # 1
 

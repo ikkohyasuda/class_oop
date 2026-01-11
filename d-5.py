@@ -6,6 +6,7 @@ class MyCounterV2:
     def count_up(self):
         self.value = self.value + self.step
 
+
 # counter1 = MyCounterV2(value=0, step=1)
 # print(counter1.value)  # 0
 

@@ -3,12 +3,13 @@ class Square:
         self.side = side
 
     def area(self):
-        value1 = self.side ** 2
+        value1 = self.side**2
         return value1
 
     def diagonal(self):
         value2 = (2 * self.side * self.side) ** 0.5
         return round(value2, 2)
+
 
 # square1 = Square(side=1.5)
 # print(square1.area())  # 2.25
